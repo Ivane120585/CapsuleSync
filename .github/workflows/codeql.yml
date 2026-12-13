@@ -1,6 +1,7 @@
 name: "CodeQL"
 
 on:
+  workflow_dispatch: {}
   push:
     branches: [ "master" ]
   pull_request:
@@ -9,6 +10,7 @@ on:
     - cron: "23 3 * * 1"
 
 permissions:
+  actions: read
   security-events: write
   packages: read
   contents: read
